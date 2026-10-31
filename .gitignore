@@ -1,0 +1,9 @@
+# Ghidra projects
+*.gpr
+*.rep/
+*.lock
+*.lock~
+# misc
+*.swp
+.DS_Store
+__pycache__/
